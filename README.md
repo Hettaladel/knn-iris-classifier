@@ -2,6 +2,7 @@
 
 **Date:** December 2024 · 3rd-year engineering (ING 3), module FIA (Fundamentals of Artificial Intelligence), University of Boumerdès (UMBB)
 **Team:** Adel Hettal, Abderrahmane Ferhat
+**Project summary (PDF):** [docs/project-summary.pdf](docs/project-summary.pdf)
 
 Classifies the three Iris flower species with a k-nearest-neighbours model (k = 3).
 
